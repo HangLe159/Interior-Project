@@ -1,0 +1,197 @@
+/* GLOBAL  */
+*{
+    box-sizing: border-box;
+}
+html,body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.clear{
+    clear:both;
+}
+
+/* HEADER  */
+.header img{
+    width: 250px;
+}
+
+.header ul{
+    list-style: none;
+    background-color: black;
+    padding: 15px 0;
+    margin: 5px 0 10px;
+}
+
+.header a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.header ul li{
+    display: inline;
+    /* top, bottom, right, left  */
+    margin: 0 10px;
+    padding: ;
+}
+
+/* CAROUSEL */
+.carousel{
+    background-image: url("../img/Abstract-Real-Estate-Logo-Graphics-23310272-1-1-580x387.jpg");
+    height: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+/* INTRO */
+.intro__text{
+    font-size: 20px;
+    margin: 25px 0 40px;
+}
+
+.intro__text span{
+    color: red;
+    font-weight: bold;
+}
+
+.intro__left, .intro__right{
+    float: left;
+    width: 50%;
+}
+
+.intro__itemSmall{
+    float: left;
+    width: 50%;
+}
+
+.intro__itemSmall img{
+    width: 100%;
+}
+
+.intro__item{
+    padding: 0 15px 25px;
+}
+
+.intro__item img{
+    width: 100%;
+    display: block;
+}
+
+/* Product */
+.products{
+    margin-bottom: 70px;
+}
+.products h2{
+    text-align: center;
+    font-size: 30px;
+
+}
+.products__item{
+    float: left;
+    width: 25%;
+    /* margin: 0 10px; */
+    padding: 0 10px;
+}
+
+.products img{
+    width: 100%;
+}
+
+.products__item h3{
+    font-size: 25px;
+}
+
+.products__item p{
+    font-size: 17px;
+}
+
+.products__item button{
+    background-color: red;
+    border: 1px solid red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 3px;
+    margin-top: 15px;
+}
+
+/* BANNER */
+.banner{
+    background-image: url("../img/banner.webp");
+    height: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.banner__circle{
+    width: 350px;
+    height: 350px;
+    background-color: rgba(141, 52, 51, 0.868);
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    /* opacity: 0.8; */
+    position: absolute;
+    top: 150px;
+    left: 340px;
+}
+
+.banner__circle p{
+    font-size: 30px;
+    margin: 0 0 20px;
+}
+
+.banner__circle p:first-child{
+    font-size: 40px;
+    margin: 70px 0 0;
+}
+
+.banner__circle p:nth-child(2){
+    font-size: 90px;
+    margin: 0;
+}
+
+/* SERVICES */
+.services{
+    margin: 30px 0 10px;
+}
+.services__content{
+    width: 70%;
+    margin: auto;
+    text-align: center;
+}
+
+.services__item{
+    float: left;
+    width: 33.33%;
+    padding: 0 10px;
+}
+
+.services__item i{
+    font-size: 40px;
+}
+
+.services__item h2{
+    margin: 10px 0;
+}
+
+.services__item p{
+    margin: 0;
+}
+
+/* FOOTER */
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer h2, .footer p{
+    margin: 0;
+}
+
+.footer h2{
+    font-size: 30px;
+}
